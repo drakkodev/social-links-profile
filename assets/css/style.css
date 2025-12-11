@@ -1,0 +1,65 @@
+body{
+    background-color: hsl(0, 0%, 8%);
+    min-height: 100vh;
+    font-family: 'Inter', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+}
+
+.profile-card{
+    background-color: hsl(0, 0%, 12%);
+    width: 320px;
+    border-radius: 15px;
+    padding: 35px;
+    text-align: center;
+}
+
+.profile-card img{
+    border-radius: 50%;
+    height: 90px;
+    width: 90px;
+    margin-bottom: 25px;
+}
+
+.profile-card h1{
+    font-weight: 600;
+    color: hsl(0, 0%, 100%);
+    margin-bottom: 8px;
+}
+
+.profile-card p{
+    color: hsl(75, 94%, 57%);
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 30px;
+}
+
+.profile-card cite{
+    color: hsl(0, 0%, 100%);
+    font-style: normal;
+    font-size: 14px;
+    display: block;
+    margin-bottom: 25px;
+}
+
+.social-link{
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    background-color: hsl(0, 0%, 20%);
+    border-radius: 8px;
+    padding: 12px 10px;
+    color: hsl(0, 0%, 100%);
+    font-family: 'Inter';
+    font-weight: 700;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.social-link:hover{
+    background-color: hsl(75, 94%, 57%);
+    color: hsl(0, 0%, 12%);
+    transition: color 0.3s ease;
+}
